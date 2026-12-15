@@ -6796,6 +6796,7 @@ body.home-page main > section:not(.hero-portada) {
   overflow: hidden;
   background: #071916;
   user-select: none;
+  touch-action: pan-y;
 }
 
 /* Capa 1: Fondo y atmósfera */
@@ -7622,15 +7623,39 @@ body.home-page main > section:not(.hero-portada) {
   }
 }
 
-/* Tablet pequeña: ocultar telemetría superior y paralaje */
+/* Tablet pequeña: ocultar telemetría superior */
 @media (max-width: 768px) {
   .hp-telemetry {
     display: none;
   }
-  .hero-canvas {
-    --mx: 0 !important;
-    --my: 0 !important;
-  }
+}
+
+/* Interacción táctil y clic en placas y panel holográfico */
+.hp-brand-plaque {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hp-brand-plaque.is-active {
+  transform: translateY(-0.35cqw) scale(1.06);
+  border-color: #4ae0b2;
+  box-shadow:
+    0 0.6cqw 1.8cqw rgba(0, 0, 0, 0.72),
+    0 0 1.8cqw rgba(74, 224, 178, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.hp-holo-panel {
+  pointer-events: auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hp-holo-panel.is-pulsing {
+  border-color: #ffffff;
+  box-shadow:
+    0 0 2.6cqw rgba(92, 245, 204, 0.92),
+    inset 0 0 1.2cqw rgba(166, 255, 234, 0.55);
 }
 
 /* Móvil: formato 4:3, 2 especialistas centrales, franja de 5 marcas y texto simplificado */

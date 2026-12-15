@@ -1,3 +1,5 @@
 portada_trabajo/
 .DS_Store
 Thumbs.db
+config.bat
+node_modules

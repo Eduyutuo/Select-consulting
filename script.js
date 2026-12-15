@@ -138,9 +138,8 @@ document.querySelectorAll('.main-nav a').forEach(l=>{l.addEventListener('click',
 
   const canvas = hero.querySelector(".hero-canvas");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const finePointer = window.matchMedia("(pointer: fine)").matches;
 
-  if (canvas && finePointer && !reducedMotion) {
+  if (canvas && !reducedMotion) {
     let rafId = 0;
     let targetX = 0;
     let targetY = 0;
@@ -151,18 +150,57 @@ document.querySelectorAll('.main-nav a').forEach(l=>{l.addEventListener('click',
       canvas.style.setProperty("--my", targetY.toFixed(3));
     };
 
-    canvas.addEventListener("mousemove", (event) => {
+    const setFromPoint = (clientX, clientY) => {
       const rect = canvas.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
-      targetX = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
-      targetY = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+      targetX = Math.max(-1, Math.min(1, ((clientX - rect.left) / rect.width - 0.5) * 2));
+      targetY = Math.max(-1, Math.min(1, ((clientY - rect.top) / rect.height - 0.5) * 2));
       if (!rafId) rafId = requestAnimationFrame(commitParallax);
-    });
+    };
 
-    canvas.addEventListener("mouseleave", () => {
+    const resetParallax = () => {
       targetX = 0;
       targetY = 0;
       if (!rafId) rafId = requestAnimationFrame(commitParallax);
+    };
+
+    canvas.addEventListener("mousemove", (event) => setFromPoint(event.clientX, event.clientY));
+    canvas.addEventListener("mouseleave", resetParallax);
+
+    canvas.addEventListener("touchstart", (event) => {
+      if (event.touches.length) {
+        setFromPoint(event.touches[0].clientX, event.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    canvas.addEventListener("touchmove", (event) => {
+      if (event.touches.length) {
+        setFromPoint(event.touches[0].clientX, event.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    canvas.addEventListener("touchend", resetParallax, { passive: true });
+    canvas.addEventListener("touchcancel", resetParallax, { passive: true });
+  }
+
+  const plaques = hero.querySelectorAll(".hp-brand-plaque");
+  plaques.forEach((plaque) => {
+    plaque.addEventListener("click", () => {
+      const wasActive = plaque.classList.contains("is-active");
+      plaques.forEach((item) => item.classList.remove("is-active"));
+      if (!wasActive) plaque.classList.add("is-active");
+    });
+  });
+
+  const holo = hero.querySelector(".hp-holo-panel");
+  if (holo) {
+    let holoTimer = 0;
+    holo.addEventListener("click", () => {
+      holo.classList.remove("is-pulsing");
+      void holo.offsetWidth;
+      holo.classList.add("is-pulsing");
+      clearTimeout(holoTimer);
+      holoTimer = setTimeout(() => holo.classList.remove("is-pulsing"), 900);
     });
   }
 })();
