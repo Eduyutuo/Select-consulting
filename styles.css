@@ -6487,6 +6487,7 @@ h1, h2{text-wrap:balance}
 .nav-cta-icon{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.2);flex:0 0 auto}
 .nav-cta-icon svg{width:14px;height:14px}
 .nav-cta-icon img{width:15px;height:15px;object-fit:contain;display:block;filter:brightness(0) invert(1)}
+.btn-with-icon{gap:10px;padding-left:12px}
 html{scroll-padding-top:112px}
 .energy-anchor-bar,
 .svc-anchor-bar{top:96px}
