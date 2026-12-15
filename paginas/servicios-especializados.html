@@ -63,12 +63,8 @@
           <span class="svc-eyebrow">Servicios especializados</span>
           <h1>Servicios end-to-end para <span class="svc-hl">infraestructura <span class="svc-hl-line">crítica</span></span></h1>
           <p>
-            Acompañamos a empresas desde el diagnóstico técnico hasta la operación continua, integrando servidores,
-            almacenamiento, virtualización, energía, respaldo, continuidad operativa y soporte especializado.
-          </p>
-          <p>
-            Diseñamos, implementamos y mantenemos infraestructura crítica de alto rendimiento para ambientes corporativos,
-            centros de datos, salas técnicas y plataformas de misión crítica.
+            Diagnóstico, arquitectura, implementación y operación continua de servidores, almacenamiento,
+            virtualización, energía, respaldo y soporte 24/7 para centros de datos y plataformas de misión crítica.
           </p>
           <div class="svc-hero-actions">
             <a href="mailto:proyectos@selectconsulting.pe" class="btn btn-primary svc-btn-mail">
@@ -162,18 +158,18 @@
         </div>
 
         <div class="svc-accordion-grid" data-svc-accordion>
-          <article class="svc-accordion-card reveal open">
-            <button type="button" class="svc-accordion-toggle" aria-expanded="true">
+          <article class="svc-accordion-card reveal">
+            <button type="button" class="svc-accordion-toggle" aria-expanded="false">
               <span>01</span>
               <strong>Nube híbrida y operación multicloud</strong>
               <em>+</em>
             </button>
             <div class="svc-accordion-content">
-              <p>Integración de ambientes híbridos con gobierno, observabilidad y automatización para cargas on-premise, edge y nube.</p>
+              <p>Ambientes híbridos con gobierno, observabilidad y automatización on-premise, edge y nube.</p>
               <ul>
-                <li>Modernización con modelos tipo HPE GreenLake, Dell APEX, Azure Arc y Nutanix.</li>
-                <li>Gobierno de recursos, visibilidad, control de costos y administración centralizada.</li>
-                <li>Estrategia para workloads críticos, continuidad y crecimiento progresivo.</li>
+                <li>Modelos HPE GreenLake, Dell APEX, Azure Arc y Nutanix.</li>
+                <li>Control de costos, visibilidad y administración centralizada.</li>
+                <li>Continuidad y escalabilidad para cargas críticas.</li>
               </ul>
             </div>
           </article>
@@ -340,7 +336,7 @@
     <section class="section section-soft" id="solicitar-servicio">
       <div class="container svc-request-grid">
         <div class="reveal"><span class="section-label">Solicitar evaluación</span><h2>Conversemos sobre su infraestructura</h2><p>Comparta sus datos y una breve descripción del proyecto.</p></div>
-        <form class="contact-form reveal" name="consulta-servicios" method="POST" action="/paginas/gracias.html" data-netlify="true" netlify-honeypot="bot-field" data-analytics-form="consulta-servicios">
+        <form class="contact-form reveal" name="consulta-servicios" method="POST" action="gracias.html" data-netlify="true" netlify-honeypot="bot-field" data-analytics-form="consulta-servicios">
           <input type="hidden" name="form-name" value="consulta-servicios"><p class="form-honeypot" aria-hidden="true"><label>No completar este campo<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <label>Nombre *<input type="text" name="nombre" required></label><label>Empresa *<input type="text" name="empresa" required></label><label>Correo *<input type="email" name="correo" required></label><label>Teléfono *<input type="tel" name="telefono" required></label><label class="full">Necesidad o proyecto *<textarea name="mensaje" rows="5" required placeholder="Ejemplo: renovación de servidores, virtualización, respaldo, UPS, climatización o soporte"></textarea></label><button type="submit" class="btn btn-primary full">Enviar solicitud</button>
         </form>
