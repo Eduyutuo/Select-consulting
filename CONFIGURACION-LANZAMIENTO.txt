@@ -1,0 +1,30 @@
+SELECT CONSULTING — CONFIGURACIÓN DE LANZAMIENTO
+Fecha de preparación: 2026-09-16
+
+1. FORMULARIOS REALES
+La web quedó preparada para Netlify Forms. En Netlify active:
+Site configuration > Forms > Form notifications > Email notification
+Destino recomendado: proyectos@selectconsulting.pe
+
+Formularios preparados:
+- contacto-select
+- cotizacion-energia
+- cotizacion-repuestos
+- consulta-servicios
+- libro-reclamaciones-select
+
+2. GOOGLE ANALYTICS 4
+Editar analytics-config.js y reemplazar:
+G-XXXXXXXXXX
+por el ID real de medición GA4.
+Se medirán clics en WhatsApp, correo, cotizador y envíos de formularios.
+
+3. GOOGLE SEARCH CONSOLE
+En index.html reemplazar REEMPLAZAR_CON_TOKEN_SEARCH_CONSOLE por el token que entregue Search Console.
+Después enviar: https://www.selectconsulting.pe/sitemap.xml
+
+4. HTTPS
+Al publicar el dominio en un hosting compatible, habilitar el certificado SSL/TLS y forzar HTTPS.
+
+5. PRUEBAS
+Antes del lanzamiento enviar un formulario de cada tipo y verificar que llegue la notificación a proyectos@selectconsulting.pe.

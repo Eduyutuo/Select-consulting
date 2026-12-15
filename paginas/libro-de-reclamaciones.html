@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#182235" />
+  <title>Libro de Reclamaciones | Select Consulting</title>
+  <meta name="description" content="Libro de Reclamaciones virtual de Select Consulting S.A.C. para registrar reclamos o quejas relacionados con productos, servicios o atención al cliente." />
+  <meta name="author" content="Select Consulting S.A.C." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.selectconsulting.pe/paginas/libro-de-reclamaciones.html" />
+  <meta property="og:title" content="Libro de Reclamaciones | Select Consulting" />
+  <meta property="og:description" content="Registra un reclamo o queja en el Libro de Reclamaciones virtual de Select Consulting S.A.C." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.selectconsulting.pe/paginas/libro-de-reclamaciones.html" />
+  <meta property="og:image" content="https://www.selectconsulting.pe/assets/datacenter-hero.jpg" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.selectconsulting.pe/"},{"@type":"ListItem","position":2,"name":"Libro de Reclamaciones","item":"https://www.selectconsulting.pe/paginas/libro-de-reclamaciones.html"}]}</script>
+  <script src="../analytics-config.js"></script>
+  <script src="../analytics.js" defer></script>
+</head>
+<body class="complaint-page">
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrapper">
+      <a href="../index.html#inicio" class="header-brand" aria-label="Select Consulting inicio">
+        <img src="../assets/favicon.png" alt="Select Consulting" />
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="../index.html#inicio">Inicio</a>
+        <a href="../index.html#quienes-somos">Quiénes somos</a>
+        <a href="../index.html#soluciones">Soluciones</a>
+        <a href="servicios-especializados.html">Servicios</a>
+        <a href="repuestos-para-servidores.html">Repuestos</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="certificaciones.html">Certificaciones</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+      <a href="../index.html#contacto" class="btn btn-primary nav-cta"><span class="nav-cta-icon" aria-hidden="true"><img src="../assets/iconos/solicitud-de-cotizacion.png" alt="" width="16" height="16"></span>Cotizar solución</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero complaint-hero">
+      <div class="container complaint-hero-grid">
+        <div>
+          <span class="section-label">Atención al consumidor</span>
+          <h1>Libro de Reclamaciones</h1>
+          <p>Registra aquí un reclamo o queja relacionado con los productos, servicios o atención brindada por Select Consulting S.A.C.</p>
+        </div>
+        <aside class="complaint-provider">
+          <span>Proveedor</span>
+          <strong>Select Consulting S.A.C.</strong>
+          <p>RUC 20548507431</p>
+          <p>Av. Elías Aguirre 647, Villa María del Triunfo, Lima</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section complaint-form-section">
+      <div class="container">
+        <div class="complaint-intro">
+          <div>
+            <span class="section-label">Hoja de reclamación virtual</span>
+            <h2>Complete los datos solicitados</h2>
+          </div>
+          <p>Los campos señalados con <strong>*</strong> son obligatorios. Al finalizar podrá imprimir o guardar una constancia de su registro.</p>
+        </div>
+
+        <form class="claim-form" id="claimForm" name="libro-reclamaciones-select" method="POST" action="/paginas/reclamo-registrado.html" data-netlify="true" netlify-honeypot="bot-field" data-analytics-form="libro-reclamaciones-select" novalidate>
+          <input type="hidden" name="form-name" value="libro-reclamaciones-select" />
+          <p class="form-honeypot" aria-hidden="true"><label>No completar este campo<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="numero-registro" id="numeroRegistro" />
+          <input type="hidden" name="fecha-registro" id="fechaRegistro" />
+
+          <fieldset class="claim-section">
+            <legend><span>1</span> Identificación del reclamante <small>* Datos requeridos</small></legend>
+            <div class="claim-grid claim-grid-three">
+              <label>Nombre <b>*</b>
+                <input type="text" name="nombre" autocomplete="given-name" required />
+              </label>
+              <label>Primer apellido <b>*</b>
+                <input type="text" name="primer-apellido" autocomplete="family-name" required />
+              </label>
+              <label>Segundo apellido
+                <input type="text" name="segundo-apellido" />
+              </label>
+              <label>Tipo de documentación <b>*</b>
+                <select name="tipo-documento" required>
+                  <option value="">Seleccione</option>
+                  <option>DNI</option>
+                  <option>Carné de extranjería</option>
+                  <option>Pasaporte</option>
+                  <option>RUC</option>
+                  <option>Otro</option>
+                </select>
+              </label>
+              <label>Número de documentación <b>*</b>
+                <input type="text" name="numero-documento" inputmode="numeric" required />
+              </label>
+              <label>Celular <b>*</b>
+                <input type="tel" name="celular" autocomplete="tel" required />
+              </label>
+              <label>Departamento <b>*</b>
+                <input type="text" name="departamento" autocomplete="address-level1" required />
+              </label>
+              <label>Provincia <b>*</b>
+                <input type="text" name="provincia" autocomplete="address-level2" required />
+              </label>
+              <label>Distrito <b>*</b>
+                <input type="text" name="distrito" autocomplete="address-level3" required />
+              </label>
+              <label class="claim-span-two">Dirección <b>*</b>
+                <input type="text" name="direccion" autocomplete="street-address" required />
+              </label>
+              <label>Referencia
+                <input type="text" name="referencia" />
+              </label>
+              <label class="claim-span-two">Correo electrónico <b>*</b>
+                <input type="email" name="correo" autocomplete="email" required />
+              </label>
+              <label>Medio preferido de respuesta <b>*</b>
+                <select name="medio-respuesta" required>
+                  <option value="">Seleccione</option>
+                  <option>Correo electrónico</option>
+                  <option>Teléfono / celular</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="claim-section">
+            <legend><span>2</span> Detalle del reclamo y orden del consumidor <small>* Datos requeridos</small></legend>
+            <div class="claim-grid claim-grid-three">
+              <label>Tipo de reclamo <b>*</b>
+                <select name="tipo-reclamo" required>
+                  <option value="">Seleccione</option>
+                  <option value="Reclamo">Reclamo</option>
+                  <option value="Queja">Queja</option>
+                </select>
+              </label>
+              <label>Tipo de consumo <b>*</b>
+                <select name="tipo-consumo" required>
+                  <option value="">Seleccione</option>
+                  <option>Producto</option>
+                  <option>Servicio</option>
+                </select>
+              </label>
+              <label>N.° de pedido
+                <input type="text" name="numero-pedido" />
+              </label>
+              <label>Fecha de reclamación / queja <b>*</b>
+                <input type="date" name="fecha-reclamacion" id="fechaReclamacion" required />
+              </label>
+              <label>Proveedor
+                <input type="text" name="proveedor" value="Select Consulting S.A.C." readonly />
+              </label>
+              <label>Monto reclamado (S/)
+                <input type="number" name="monto-reclamado" min="0" step="0.01" inputmode="decimal" />
+              </label>
+              <label class="claim-span-three">Descripción del producto o servicio <b>*</b>
+                <textarea name="descripcion-producto-servicio" rows="4" required></textarea>
+              </label>
+              <label>Fecha de compra
+                <input type="date" name="fecha-compra" />
+              </label>
+              <label>Fecha de consumo
+                <input type="date" name="fecha-consumo" />
+              </label>
+              <label>Fecha de caducidad
+                <input type="date" name="fecha-caducidad" />
+              </label>
+              <label class="claim-span-three">Detalle de la reclamación o queja, según lo indicado por el cliente <b>*</b>
+                <textarea name="detalle-reclamacion" rows="6" required></textarea>
+              </label>
+              <label class="claim-span-three">Pedido del cliente <b>*</b>
+                <textarea name="pedido-cliente" rows="5" required></textarea>
+              </label>
+            </div>
+          </fieldset>
+
+          <section class="claim-definitions" aria-label="Definiciones">
+            <p><strong>Reclamo:</strong> disconformidad relacionada con los productos o servicios.</p>
+            <p><strong>Queja:</strong> disconformidad no relacionada con los productos o servicios, o malestar respecto de la atención al público.</p>
+          </section>
+
+          <fieldset class="claim-section claim-consents">
+            <legend><span>3</span> Declaraciones y consentimiento</legend>
+            <label class="claim-check">
+              <input type="checkbox" name="declaracion-jurada" required />
+              <span>Declaro que soy el dueño del servicio o una persona autorizada y acepto el contenido de este formulario, declarando bajo juramento la veracidad de los hechos descritos. <b>*</b></span>
+            </label>
+            <label class="claim-check">
+              <input type="checkbox" name="acepta-privacidad" required />
+              <span>He leído y acepto la <a href="privacidad.html" target="_blank">Política de privacidad y seguridad</a> y la Política de cookies. <b>*</b></span>
+            </label>
+          </fieldset>
+
+          <div class="claim-legal-notes">
+            <p>La formulación del reclamo no impide acudir a otros medios de solución de controversias ni constituye un requisito previo para presentar una denuncia ante el Indecopi.</p>
+            <p>El proveedor debe responder el reclamo o queja en un plazo máximo de quince (15) días hábiles, no prorrogables, mediante el canal indicado por el consumidor.</p>
+            <p>El consumidor autoriza ser contactado después de la atención para evaluar la calidad y satisfacción del proceso.</p>
+          </div>
+
+          <div class="claim-actions">
+            <button type="reset" class="btn btn-outline claim-reset">Limpiar formulario</button>
+            <button type="submit" class="btn btn-primary">Registrar reclamo o queja</button>
+          </div>
+          <p class="claim-form-status" id="claimFormStatus" role="alert" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="claim-confirmation" id="claimConfirmation" hidden>
+    <div class="claim-confirmation-dialog" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle">
+      <button type="button" class="claim-close" id="closeConfirmation" aria-label="Cerrar">×</button>
+      <span class="claim-success-icon">✓</span>
+      <p class="section-label">Registro preparado</p>
+      <h2 id="confirmationTitle">Constancia de reclamación</h2>
+      <p>Número de registro preparado:</p>
+      <strong id="confirmationNumber"></strong>
+      <p class="claim-confirmation-note">Guarde o imprima esta constancia. El registro se envía mediante el formulario web y queda disponible para su atención.</p>
+      <div class="claim-actions">
+        <button type="button" class="btn btn-outline" id="emailClaim">Preparar correo</button>
+        <button type="button" class="btn btn-primary" id="printClaim">Imprimir constancia</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="floating-actions" aria-label="Accesos rápidos">
+    <a class="floating-whatsapp" href="https://wa.me/51931503855?text=Hola%20Select%20Consulting%2C%20deseo%20realizar%20una%20consulta" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.72 12.72 0 0 0 5.09 22.4L3.7 28.8l6.55-1.72A12.73 12.73 0 1 0 16.02 3.2Zm0 22.9a10.12 10.12 0 0 1-5.16-1.42l-.37-.22-3.89 1.02.82-3.8-.25-.39a10.08 10.08 0 1 1 8.85 4.8Zm5.86-7.55c-.32-.16-1.9-.94-2.2-1.04-.3-.11-.52-.16-.74.16-.21.32-.85 1.04-1.04 1.25-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.6-1.6-.96-.85-1.6-1.9-1.8-2.22-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.22.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.56-.74-.57h-.63c-.22 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.31c.16.22 2.27 3.46 5.5 4.85.77.33 1.37.53 1.84.68.77.24 1.48.21 2.04.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.14-.29-.22-.61-.38Z"/></svg>
+    </a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="../assets/logo-select-consulting.png" alt="Select Consulting" />
+        <p>Soluciones tecnológicas para transformar, respaldar y optimizar tu operación.</p>
+      </div>
+      <div>
+        <h3>Soluciones</h3>
+        <a href="servicios-especializados.html">Servicios especializados</a>
+        <a href="servidores-empresariales.html">Servidores empresariales</a>
+        <a href="repuestos-para-servidores.html">Repuestos para servidores</a>
+        <a href="cotizar-repuestos.html">Cotizador de repuestos</a>
+        <a href="backup-y-recuperacion.html">Backup y recuperación</a>
+        <a href="soluciones-energeticas.html">Soluciones Energéticas</a>
+      </div>
+      <div>
+        <h3>Empresa</h3>
+        <a href="../index.html#quienes-somos">Quiénes somos</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="certificaciones.html">Certificaciones</a>
+        <a href="libro-de-reclamaciones.html">Libro de Reclamaciones</a>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Lima, Perú</p>
+        <p>Correo: proyectos@selectconsulting.pe</p>
+        <p>WhatsApp: +51 931 503 855</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Select Consulting S.A.C. Todos los derechos reservados.</p>
+      <p><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script src="../libro-reclamaciones.js"></script>
+</body>
+</html>
