@@ -6886,11 +6886,11 @@ body.home-page main > section:not(.hero-portada) {
   font-weight: 800;
   line-height: 0.85;
   letter-spacing: -0.04em;
-  background: linear-gradient(180deg, #52adff 0%, #0072ce 62%, #005bb0 100%);
+  background: linear-gradient(180deg, #dff0ff 0%, #6bbbff 44%, #1488e8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0.5cqw 1.6cqw rgba(16, 175, 130, 0.25));
+  filter: drop-shadow(0 0.35cqw 1.4cqw rgba(77, 166, 255, 0.55));
 }
 
 .hp-micro-tagline {
@@ -7304,10 +7304,11 @@ body.home-page main > section:not(.hero-portada) {
 }
 
 .hp-word-select .hp-char {
-  background: linear-gradient(180deg, #52adff 0%, #0072ce 62%, #005bb0 100%);
+  background: linear-gradient(180deg, #dff0ff 0%, #6bbbff 44%, #1488e8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  filter: drop-shadow(0 0.35cqw 1.4cqw rgba(77, 166, 255, 0.55));
 }
 
 .hp-word-consulting .hp-char {
