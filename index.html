@@ -48,8 +48,8 @@
       <svg viewBox="0 0 920 280" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
         <defs>
           <linearGradient id="hpChartArea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#33d6a4" stop-opacity="0.34"/>
-            <stop offset="100%" stop-color="#33d6a4" stop-opacity="0.0"/>
+            <stop offset="0%" stop-color="#3b9eff" stop-opacity="0.34"/>
+            <stop offset="100%" stop-color="#3b9eff" stop-opacity="0.0"/>
           </linearGradient>
           <filter id="hpGlow" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="2.5" result="blur"/>
@@ -61,7 +61,7 @@
         </defs>
 
         <!-- Regla vertical izquierda junto a SELECT -->
-        <g class="hp-tel-ruler" stroke="#3bd6a4" stroke-opacity="0.45" stroke-width="1">
+        <g class="hp-tel-ruler" stroke="#42a4ff" stroke-opacity="0.45" stroke-width="1">
           <line x1="22" y1="18" x2="22" y2="180"/>
           <line x1="22" y1="24" x2="46" y2="24"/><line x1="22" y1="32" x2="38" y2="32"/>
           <line x1="22" y1="40" x2="54" y2="40"/><line x1="22" y1="48" x2="38" y2="48"/>
@@ -78,14 +78,14 @@
         <!-- Diagrama Isométrico de Nodos de Servidor -->
         <g class="hp-tel-iso" transform="translate(88, 18)">
           <!-- Líneas de conexión -->
-          <g stroke="#39d8a7" stroke-opacity="0.55" stroke-width="1.2">
+          <g stroke="#42a4ff" stroke-opacity="0.55" stroke-width="1.2">
             <line x1="108" y1="62" x2="46" y2="36"/>
             <line x1="108" y1="62" x2="176" y2="34"/>
             <line x1="108" y1="62" x2="46" y2="92"/>
             <line x1="108" y1="62" x2="176" y2="92"/>
           </g>
           <!-- Nodos satélite -->
-          <g fill="#0c2d27" stroke="#39d8a7" stroke-width="1.2">
+          <g fill="#081f47" stroke="#42a4ff" stroke-width="1.2">
             <polygon points="46,24 62,32 62,46 46,54 30,46 30,32"/>
             <polygon points="176,22 192,30 192,44 176,52 160,44 160,30"/>
             <polygon points="46,78 62,86 62,100 46,108 30,100 30,86"/>
@@ -93,18 +93,18 @@
           </g>
           <!-- Nodo central -->
           <g class="hp-tel-iso-core" filter="url(#hpGlow)">
-            <polygon points="108,34 134,47 108,60 82,47" fill="#2cc797" fill-opacity="0.35" stroke="#5cf2c5" stroke-width="1.4"/>
-            <polygon points="82,47 108,60 108,90 82,77" fill="#1b7c61" fill-opacity="0.55" stroke="#4be0b4" stroke-width="1.2"/>
-            <polygon points="134,47 108,60 108,90 134,77" fill="#105341" fill-opacity="0.65" stroke="#4be0b4" stroke-width="1.2"/>
+            <polygon points="108,34 134,47 108,60 82,47" fill="#007ae0" fill-opacity="0.35" stroke="#6bbbff" stroke-width="1.4"/>
+            <polygon points="82,47 108,60 108,90 82,77" fill="#0b469c" fill-opacity="0.55" stroke="#52adff" stroke-width="1.2"/>
+            <polygon points="134,47 108,60 108,90 134,77" fill="#092d68" fill-opacity="0.65" stroke="#52adff" stroke-width="1.2"/>
           </g>
           <!-- Mini barra debajo -->
-          <line x1="30" y1="126" x2="192" y2="126" stroke="#39d8a7" stroke-opacity="0.35" stroke-width="1"/>
-          <rect x="30" y="123" width="38" height="3" fill="#46e0b3" fill-opacity="0.7"/>
+          <line x1="30" y1="126" x2="192" y2="126" stroke="#42a4ff" stroke-opacity="0.35" stroke-width="1"/>
+          <rect x="30" y="123" width="38" height="3" fill="#52adff" fill-opacity="0.7"/>
         </g>
 
         <!-- Gráfico de Telemetría Ascendente -->
         <g class="hp-tel-chart" transform="translate(330, 14)">
-          <g stroke="#39d8a7" stroke-opacity="0.14" stroke-width="1">
+          <g stroke="#42a4ff" stroke-opacity="0.14" stroke-width="1">
             <line x1="0" y1="20" x2="0" y2="128"/>
             <line x1="32" y1="20" x2="32" y2="128"/>
             <line x1="64" y1="20" x2="64" y2="128"/>
@@ -115,8 +115,8 @@
             <line x1="0" y1="128" x2="205" y2="128"/>
           </g>
           <path d="M 0 120 L 32 110 L 64 116 L 96 86 L 128 96 L 160 66 L 198 32 L 198 128 L 0 128 Z" fill="url(#hpChartArea)"/>
-          <polyline class="hp-tel-chart-line" points="0,120 32,110 64,116 96,86 128,96 160,66 198,32" stroke="#4cf0c0" stroke-width="2" filter="url(#hpGlow)"/>
-          <g fill="#a6ffea">
+          <polyline class="hp-tel-chart-line" points="0,120 32,110 64,116 96,86 128,96 160,66 198,32" stroke="#61b6ff" stroke-width="2" filter="url(#hpGlow)"/>
+          <g fill="#bfe4ff">
             <circle cx="32" cy="110" r="2.2"/><circle cx="64" cy="116" r="2.2"/>
             <circle cx="96" cy="86" r="2.5"/><circle cx="128" cy="96" r="2.2"/>
             <circle cx="160" cy="66" r="2.5"/><circle cx="198" cy="32" r="3"/>
@@ -126,12 +126,12 @@
         <!-- Red de Monitoreo Derecha -->
         <g class="hp-tel-net" transform="translate(570, 10)">
           <!-- Etiquetas técnicas superiores -->
-          <rect x="0" y="6" width="64" height="4" fill="#39d8a7" fill-opacity="0.55"/>
-          <rect x="0" y="14" width="44" height="3" fill="#39d8a7" fill-opacity="0.35"/>
-          <rect x="0" y="21" width="54" height="3" fill="#39d8a7" fill-opacity="0.28"/>
-          <polyline class="hp-tel-net-line" points="18,124 68,94 118,110 176,68 238,84 298,42" stroke="#43ddb0" stroke-opacity="0.7" stroke-width="1.5"/>
-          <polyline points="18,96 76,118 134,80 198,98 258,58 312,72" stroke="#9beee0" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 3"/>
-          <g fill="#7effdf" filter="url(#hpGlow)">
+          <rect x="0" y="6" width="64" height="4" fill="#42a4ff" fill-opacity="0.55"/>
+          <rect x="0" y="14" width="44" height="3" fill="#42a4ff" fill-opacity="0.35"/>
+          <rect x="0" y="21" width="54" height="3" fill="#42a4ff" fill-opacity="0.28"/>
+          <polyline class="hp-tel-net-line" points="18,124 68,94 118,110 176,68 238,84 298,42" stroke="#4daaff" stroke-opacity="0.7" stroke-width="1.5"/>
+          <polyline points="18,96 76,118 134,80 198,98 258,58 312,72" stroke="#a6d8ff" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <g fill="#8cd0ff" filter="url(#hpGlow)">
             <circle cx="68" cy="94" r="2.5"/><circle cx="118" cy="110" r="2.5"/>
             <circle cx="176" cy="68" r="3"/><circle cx="238" cy="84" r="2.5"/>
             <circle cx="298" cy="42" r="3"/><circle cx="134" cy="80" r="2.2"/>
@@ -141,9 +141,9 @@
 
         <!-- Línea divisoria inferior + microtexto de telemetría -->
         <g class="hp-tel-meta">
-          <line x1="540" y1="168" x2="908" y2="168" stroke="#46e0b3" stroke-opacity="0.45" stroke-width="1"/>
-          <text x="542" y="182" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#b8efe1" fill-opacity="0.72" font-family="Space Grotesk, sans-serif" font-size="8.2" font-weight="600" letter-spacing="1.1">SELECT CONSULTING · ENTERPRISE IT INFRASTRUCTURE &amp; CRITICAL OPERATIONS</text>
-          <g fill="#8ed8c5" fill-opacity="0.48">
+          <line x1="540" y1="168" x2="908" y2="168" stroke="#52adff" stroke-opacity="0.45" stroke-width="1"/>
+          <text x="542" y="182" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#c2e0ff" fill-opacity="0.72" font-family="Space Grotesk, sans-serif" font-size="8.2" font-weight="600" letter-spacing="1.1">SELECT CONSULTING · ENTERPRISE IT INFRASTRUCTURE &amp; CRITICAL OPERATIONS</text>
+          <g fill="#94c4f0" fill-opacity="0.48">
             <rect x="640" y="198" width="96" height="3" rx="1"/>
             <rect x="640" y="206" width="84" height="3" rx="1"/>
             <rect x="640" y="214" width="92" height="3" rx="1"/>
@@ -173,18 +173,18 @@
     <!-- Capa 6: Panel Holográfico en el dedo de la especialista central -->
     <div class="hp-holo-panel" aria-hidden="true">
       <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="2" y="2" width="116" height="76" rx="4" stroke="#5ff5cb" stroke-opacity="0.7" stroke-width="1.2"/>
-        <line x1="2" y1="20" x2="118" y2="20" stroke="#5ff5cb" stroke-opacity="0.35" stroke-width="0.8"/>
-        <line x1="2" y1="40" x2="118" y2="40" stroke="#5ff5cb" stroke-opacity="0.22" stroke-width="0.8"/>
-        <line x1="2" y1="60" x2="118" y2="60" stroke="#5ff5cb" stroke-opacity="0.22" stroke-width="0.8"/>
-        <line x1="40" y1="20" x2="40" y2="78" stroke="#5ff5cb" stroke-opacity="0.22" stroke-width="0.8"/>
-        <line x1="80" y1="20" x2="80" y2="78" stroke="#5ff5cb" stroke-opacity="0.22" stroke-width="0.8"/>
-        <rect x="10" y="8" width="38" height="6" rx="1.5" fill="#7bffdc" fill-opacity="0.65"/>
-        <circle cx="96" cy="11" r="3" fill="#7bffdc"/>
-        <circle cx="107" cy="11" r="3" fill="#7bffdc" fill-opacity="0.45"/>
-        <polyline class="hp-holo-line" points="12,62 28,46 46,52 66,32 86,42 108,26" stroke="#8effe4" stroke-width="2"/>
+        <rect x="2" y="2" width="116" height="76" rx="4" stroke="#70beff" stroke-opacity="0.7" stroke-width="1.2"/>
+        <line x1="2" y1="20" x2="118" y2="20" stroke="#70beff" stroke-opacity="0.35" stroke-width="0.8"/>
+        <line x1="2" y1="40" x2="118" y2="40" stroke="#70beff" stroke-opacity="0.22" stroke-width="0.8"/>
+        <line x1="2" y1="60" x2="118" y2="60" stroke="#70beff" stroke-opacity="0.22" stroke-width="0.8"/>
+        <line x1="40" y1="20" x2="40" y2="78" stroke="#70beff" stroke-opacity="0.22" stroke-width="0.8"/>
+        <line x1="80" y1="20" x2="80" y2="78" stroke="#70beff" stroke-opacity="0.22" stroke-width="0.8"/>
+        <rect x="10" y="8" width="38" height="6" rx="1.5" fill="#8cd0ff" fill-opacity="0.65"/>
+        <circle cx="96" cy="11" r="3" fill="#8cd0ff"/>
+        <circle cx="107" cy="11" r="3" fill="#8cd0ff" fill-opacity="0.45"/>
+        <polyline class="hp-holo-line" points="12,62 28,46 46,52 66,32 86,42 108,26" stroke="#9ed8ff" stroke-width="2"/>
         <circle cx="66" cy="32" r="3.5" fill="#ffffff"/>
-        <circle cx="108" cy="26" r="3" fill="#8effe4"/>
+        <circle cx="108" cy="26" r="3" fill="#9ed8ff"/>
       </svg>
     </div>
 
@@ -496,12 +496,12 @@
     <svg viewBox="0 0 1440 540" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
       <defs>
         <linearGradient id="spareWave1" x1="900" y1="0" x2="1440" y2="380" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#22c997" stop-opacity="0.16"/>
+          <stop offset="0%" stop-color="#1488e8" stop-opacity="0.16"/>
           <stop offset="100%" stop-color="#0a4a3d" stop-opacity="0.72"/>
         </linearGradient>
         <linearGradient id="spareWave2" x1="650" y1="120" x2="1440" y2="540" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#27d39f" stop-opacity="0.06"/>
-          <stop offset="100%" stop-color="#149672" stop-opacity="0.34"/>
+          <stop offset="0%" stop-color="#2494f2" stop-opacity="0.06"/>
+          <stop offset="100%" stop-color="#0066bd" stop-opacity="0.34"/>
         </linearGradient>
       </defs>
       <path d="M520 0 C740 160, 1060 110, 1440 0 L1440 280 C1220 180, 960 220, 680 0 Z" fill="url(#spareWave1)"/>
@@ -811,12 +811,12 @@
   <div class="footer-v2-glow-br" aria-hidden="true">
     <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
       <path d="M0 220 C140 205, 260 155, 420 40 L420 220 Z" fill="url(#footerWaveGrad)" fill-opacity="0.35"/>
-      <path d="M60 220 C190 190, 300 135, 420 22" stroke="#34d4a4" stroke-opacity="0.45" stroke-width="1.2"/>
-      <path d="M140 220 C250 185, 340 138, 420 72" stroke="#34d4a4" stroke-opacity="0.28" stroke-width="1"/>
+      <path d="M60 220 C190 190, 300 135, 420 22" stroke="#3b9eff" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M140 220 C250 185, 340 138, 420 72" stroke="#3b9eff" stroke-opacity="0.28" stroke-width="1"/>
       <defs>
         <linearGradient id="footerWaveGrad" x1="120" y1="220" x2="420" y2="40" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#0f5a4a" stop-opacity="0"/>
-          <stop offset="100%" stop-color="#22c997" stop-opacity="0.85"/>
+          <stop offset="0%" stop-color="#093375" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#1488e8" stop-opacity="0.85"/>
         </linearGradient>
       </defs>
     </svg>
