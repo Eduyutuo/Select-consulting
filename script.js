@@ -63,7 +63,14 @@ document.querySelectorAll('.main-nav a').forEach(l=>{l.addEventListener('click',
 
   if (whatsappButton) whatsappButton.addEventListener("click", () => {
     if (!validateRequired()) return;
-    window.open("https://wa.me/51931503855?text=" + encodeURIComponent(buildMessage()), "_blank", "noopener");
+    window.location.href = "https://wa.me/51931503855?text=" + encodeURIComponent(buildMessage());
+  });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (form.querySelector('input[name="bot-field"]')?.value?.trim()) return;
+    if (!validateRequired()) return;
+    window.location.href = "https://wa.me/51931503855?text=" + encodeURIComponent(buildMessage());
   });
 })();
 
@@ -223,4 +230,51 @@ document.querySelectorAll('.main-nav a').forEach(l=>{l.addEventListener('click',
 
   updateHeaderOnScroll();
   window.addEventListener("scroll", updateHeaderOnScroll, { passive: true });
+})();
+
+// FORMULARIOS DE CONTACTO Y COTIZACIÓN -> WHATSAPP
+(function () {
+  const WHATSAPP_NUMBER = "51931503855";
+  const FORM_TITLES = {
+    "contacto-select": "Hola Select Consulting, envío una consulta desde la web:",
+    "consulta-servicios": "Hola Select Consulting, solicito evaluación de servicios especializados:",
+    "cotizacion-energia": "Hola Select Consulting, solicito cotización de Soluciones Energéticas:"
+  };
+  const FIELD_LABELS = {
+    nombre: "Nombre",
+    empresa: "Empresa",
+    correo: "Correo",
+    telefono: "Teléfono",
+    solucion: "Solución de interés",
+    medio: "Medio preferido",
+    interes: "Tipo de interés",
+    mensaje: "Mensaje"
+  };
+
+  Object.keys(FORM_TITLES).forEach((formName) => {
+    const form = document.querySelector(`form[name="${formName}"]`);
+    if (!form) return;
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (form.querySelector('input[name="bot-field"]')?.value?.trim()) return;
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const data = new FormData(form);
+      const lines = [FORM_TITLES[formName], ""];
+      data.forEach((value, key) => {
+        if (key === "form-name" || key === "bot-field") return;
+        const clean = String(value || "").trim();
+        if (!clean) return;
+        const label = FIELD_LABELS[key] || key;
+        lines.push(`${label}: ${clean}`);
+      });
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.location.href = waUrl;
+    });
+  });
 })();

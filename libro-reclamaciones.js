@@ -62,9 +62,10 @@ if (claimForm) {
   }
 
   claimForm.addEventListener("submit", (event) => {
+    event.preventDefault();
     status.textContent = "";
+    if (claimForm.querySelector('input[name="bot-field"]')?.value?.trim()) return;
     if (!claimForm.checkValidity()) {
-      event.preventDefault();
       claimForm.reportValidity();
       status.textContent = "Revise los campos obligatorios antes de continuar.";
       status.className = "claim-form-status error";
@@ -75,17 +76,12 @@ if (claimForm) {
     registrationDate.value = new Date().toLocaleString("es-PE");
     confirmationNumber.textContent = currentClaimNumber;
     try { localStorage.setItem("selectClaimNumber", currentClaimNumber); } catch (e) {}
-    const localPreview = location.protocol === "file:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
-    if (localPreview) {
-      event.preventDefault();
-      status.textContent = "Vista local: formulario validado. En hosting compatible se enviará automáticamente.";
-      status.className = "claim-form-status success";
-      confirmation.hidden = false;
-      document.body.classList.add("claim-dialog-open");
-    } else {
-      status.textContent = "Enviando registro...";
-      status.className = "claim-form-status success";
-    }
+    status.textContent = "Registro generado. Redirigiendo a WhatsApp...";
+    status.className = "claim-form-status success";
+    confirmation.hidden = false;
+    document.body.classList.add("claim-dialog-open");
+    const waUrl = `https://wa.me/51931503855?text=${encodeURIComponent(getClaimSummary())}`;
+    window.open(waUrl, "_blank", "noopener");
   });
 
   document.getElementById("closeConfirmation").addEventListener("click", () => {
