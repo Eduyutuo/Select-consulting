@@ -203,6 +203,13 @@ document.querySelectorAll('.main-nav a').forEach(l=>{l.addEventListener('click',
       holoTimer = setTimeout(() => holo.classList.remove("is-pulsing"), 900);
     });
   }
+
+  document.addEventListener("click", (event) => {
+    const closeBtn = event.target.closest(".hp-action-close");
+    if (closeBtn) {
+      hero.classList.add("hp-bar-dismissed");
+    }
+  });
 })();
 
 // HEADER: CAMBIO A GAMA DE COLORES DEL LOGO AL HACER SCROLL

@@ -6779,11 +6779,25 @@ body.home-page main > section:not(.hero-portada) {
   box-shadow: 0 24px 60px rgba(6, 24, 21, 0.22);
 }
 
-@media (min-width: 769px) {
+@media (min-width: 769px) and (min-height: 560px) {
   .hero-portada {
     height: 100vh;
     height: 100dvh;
     max-height: 100dvh;
+  }
+}
+
+/* En celular horizontal (poca altura) evitar aplastar la portada */
+@media (max-height: 559px) {
+  .hero-portada {
+    height: auto;
+    max-height: none;
+    min-height: 100dvh;
+  }
+  .hero-portada .hero-canvas {
+    flex: none;
+    aspect-ratio: 16 / 9;
+    min-height: 320px;
   }
 }
 
@@ -8803,6 +8817,51 @@ body:not(.home-page) .site-header {
   }
   .subhero-panel {
     padding: 20px;
+  }
+}
+
+/* ============================================================
+   BOTÓN CERRAR DE LA BARRA DE ACCIÓN (.hp-action-bar)
+   ============================================================ */
+.hp-action-bar {
+  position: relative;
+}
+
+.hp-action-close {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  border: 1px solid rgba(100, 211, 193, 0.32);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(230, 250, 244, 0.92);
+  font-size: 1.25rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.hp-action-close:hover {
+  background: rgba(39, 211, 159, 0.22);
+  border-color: #4ae0b2;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.hero-portada.hp-bar-dismissed .hp-action-bar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hp-action-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    font-size: 1.1rem;
   }
 }
 
