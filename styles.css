@@ -741,7 +741,7 @@ a { color: inherit; text-decoration: none; }
 .section-dark {
   background:
     linear-gradient(135deg, rgba(4,15,36,.98), rgba(5,35,82,.94)),
-    url("assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("assets/datacenter-hero.webp") center / cover no-repeat;
   color: #ffffff;
 }
 .section-dark h2 { color: #ffffff; }
@@ -1245,7 +1245,7 @@ a { color: inherit; text-decoration: none; }
 
 
 /* ================== V12 PROFESIONAL ================== */
-.nav-v12{grid-template-columns:auto 1fr auto}.header-brand{display:flex;align-items:center}.header-brand img{width:270px}.nav-v12 .main-nav{font-size:.95rem;gap:18px}.hero-content h1{max-width:980px}.hero-content p{max-width:840px}.intro-grid-four{grid-template-columns:.85fr .85fr .95fr 1.45fr}.spare-parts-card{background:linear-gradient(135deg,rgba(19,182,158,.08),rgba(255,255,255,.98))}.spare-parts-card .metric{font-size:1.85rem}.spare-parts-card p{font-size:.94rem;line-height:1.55}.card-link{color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:.86rem}.solution-card{min-height:330px}.spare-section{background:radial-gradient(circle at top right,rgba(19,182,158,.10),transparent 30%),#fff}.spare-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}.spare-main{border-radius:28px;padding:38px;background:linear-gradient(135deg,rgba(7,36,92,.96),rgba(5,87,143,.92)),url('assets/datacenter-hero.jpg') center/cover no-repeat;color:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08)}.spare-main h3{margin:0 0 14px;font-size:2rem;line-height:1.15}.spare-main p{color:rgba(255,255,255,.88);margin:0 0 26px}.spare-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.spare-list span{position:relative;min-height:54px;padding:16px 16px 16px 44px;border-radius:16px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:800;box-shadow:0 10px 24px rgba(8,35,77,.06);transition:.25s ease}.spare-list span::before{content:'✓';position:absolute;left:15px;top:17px;width:20px;height:20px;border-radius:8px;background:var(--sky);color:var(--cyan);display:grid;place-items:center;font-size:.8rem;font-weight:900}.spare-list span:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(19,182,158,.34)}.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.case-card{border-radius:24px;padding:30px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08);transition:.25s ease}.case-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(19,182,158,.34)}.case-card h3{color:var(--navy);margin:0 0 12px;font-size:1.35rem}.case-card p{color:var(--muted);margin:0 0 18px}.case-card span{display:inline-flex;padding:7px 12px;border-radius:999px;background:var(--sky);color:var(--blue);font-weight:900;font-size:.82rem}.complaint-form-card{margin-top:28px;border-radius:28px;padding:34px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08)}.complaint-form-card h3{margin:0 0 22px;color:var(--navy);font-size:1.7rem}.complaint-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.complaint-form label{display:grid;gap:8px;color:var(--navy);font-weight:900}.complaint-form input,.complaint-form select,.complaint-form textarea{width:100%;border:1px solid var(--line);border-radius:14px;min-height:48px;padding:12px 14px;font:inherit;color:var(--ink);background:#fff;outline:none}.contact-data{margin-top:24px;padding:20px;border-radius:18px;background:#fff;border:1px solid var(--line)}.contact-data p{margin:7px 0}.brand-logo-card img,.client-logo-card img{object-fit:contain}.footer p{word-break:break-word}
+.nav-v12{grid-template-columns:auto 1fr auto}.header-brand{display:flex;align-items:center}.header-brand img{width:270px}.nav-v12 .main-nav{font-size:.95rem;gap:18px}.hero-content h1{max-width:980px}.hero-content p{max-width:840px}.intro-grid-four{grid-template-columns:.85fr .85fr .95fr 1.45fr}.spare-parts-card{background:linear-gradient(135deg,rgba(19,182,158,.08),rgba(255,255,255,.98))}.spare-parts-card .metric{font-size:1.85rem}.spare-parts-card p{font-size:.94rem;line-height:1.55}.card-link{color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:.86rem}.solution-card{min-height:330px}.spare-section{background:radial-gradient(circle at top right,rgba(19,182,158,.10),transparent 30%),#fff}.spare-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}.spare-main{border-radius:28px;padding:38px;background:linear-gradient(135deg,rgba(7,36,92,.96),rgba(5,87,143,.92)),url('assets/datacenter-hero.webp') center/cover no-repeat;color:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08)}.spare-main h3{margin:0 0 14px;font-size:2rem;line-height:1.15}.spare-main p{color:rgba(255,255,255,.88);margin:0 0 26px}.spare-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.spare-list span{position:relative;min-height:54px;padding:16px 16px 16px 44px;border-radius:16px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:800;box-shadow:0 10px 24px rgba(8,35,77,.06);transition:.25s ease}.spare-list span::before{content:'✓';position:absolute;left:15px;top:17px;width:20px;height:20px;border-radius:8px;background:var(--sky);color:var(--cyan);display:grid;place-items:center;font-size:.8rem;font-weight:900}.spare-list span:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(19,182,158,.34)}.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.case-card{border-radius:24px;padding:30px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08);transition:.25s ease}.case-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(19,182,158,.34)}.case-card h3{color:var(--navy);margin:0 0 12px;font-size:1.35rem}.case-card p{color:var(--muted);margin:0 0 18px}.case-card span{display:inline-flex;padding:7px 12px;border-radius:999px;background:var(--sky);color:var(--blue);font-weight:900;font-size:.82rem}.complaint-form-card{margin-top:28px;border-radius:28px;padding:34px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(8,35,77,.08)}.complaint-form-card h3{margin:0 0 22px;color:var(--navy);font-size:1.7rem}.complaint-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.complaint-form label{display:grid;gap:8px;color:var(--navy);font-weight:900}.complaint-form input,.complaint-form select,.complaint-form textarea{width:100%;border:1px solid var(--line);border-radius:14px;min-height:48px;padding:12px 14px;font:inherit;color:var(--ink);background:#fff;outline:none}.contact-data{margin-top:24px;padding:20px;border-radius:18px;background:#fff;border:1px solid var(--line)}.contact-data p{margin:7px 0}.brand-logo-card img,.client-logo-card img{object-fit:contain}.footer p{word-break:break-word}
 @media (max-width:1100px){.nav-v12{grid-template-columns:auto auto auto}.header-brand img{width:215px}.intro-grid-four,.hero-features{grid-template-columns:repeat(2,1fr)}.spare-grid,.case-grid{grid-template-columns:1fr}.case-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:720px){.header-brand img{width:170px}.intro-grid-four,.spare-list,.case-grid,.complaint-form{grid-template-columns:1fr}.intro-grid-four article{border-right:0;border-bottom:1px solid var(--line)}.intro-grid-four article:last-child{border-bottom:0}.spare-main{padding:28px}.spare-main h3{font-size:1.65rem}.complaint-form-card{padding:28px}.nav-cta{display:none}}
 
@@ -1414,7 +1414,7 @@ a { color: inherit; text-decoration: none; }
   color: #ffffff;
   background:
     linear-gradient(135deg, rgba(4,15,36,.96), rgba(5,35,82,.88)),
-    url("assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("assets/datacenter-hero.webp") center / cover no-repeat;
   overflow: hidden;
 }
 
@@ -1538,7 +1538,7 @@ a { color: inherit; text-decoration: none; }
 .dark-detail {
   background:
     linear-gradient(135deg, rgba(7,36,92,.98), rgba(5,87,143,.92)),
-    url("assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("assets/datacenter-hero.webp") center / cover no-repeat;
   color: #ffffff;
 }
 
@@ -2186,7 +2186,7 @@ a { color: inherit; text-decoration: none; }
   overflow: hidden;
   background:
     linear-gradient(100deg, rgba(1, 10, 28, .96) 0%, rgba(4, 21, 52, .86) 46%, rgba(0, 10, 28, .72) 100%),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
   isolation: isolate;
 }
 
@@ -2655,7 +2655,7 @@ a { color: inherit; text-decoration: none; }
   overflow: hidden;
   background:
     linear-gradient(135deg, rgba(7,36,92,.96), rgba(6,197,232,.72)),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
   box-shadow: 0 18px 42px rgba(8,35,77,.16);
 }
 
@@ -2756,7 +2756,7 @@ a { color: inherit; text-decoration: none; }
   color: #ffffff;
   background:
     linear-gradient(135deg, rgba(3,17,45,.98), rgba(7,36,92,.94)),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
   box-shadow: 0 25px 70px rgba(8,35,77,.24);
 }
 
@@ -2927,7 +2927,7 @@ a { color: inherit; text-decoration: none; }
 .trust-subhero {
   background:
     linear-gradient(135deg, rgba(4,15,36,.96), rgba(5,35,82,.88)),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
 }
 
 @media (max-width: 760px) {
@@ -3054,7 +3054,7 @@ a { color: inherit; text-decoration: none; }
 
 /* SPARES QUOTE V21 */
 .spares-request-page{background:radial-gradient(circle at 10% 4%,rgba(19,182,158,.08),transparent 30%),linear-gradient(180deg,#fff 0%,#f7fcff 100%)}
-.spares-hero{position:relative;overflow:hidden;padding:92px 0 80px;color:#fff;background:linear-gradient(105deg,rgba(3,14,38,.96) 0%,rgba(7,36,92,.88) 48%,rgba(4,16,42,.78) 100%),url("../assets/datacenter-hero.jpg") center/cover no-repeat}
+.spares-hero{position:relative;overflow:hidden;padding:92px 0 80px;color:#fff;background:linear-gradient(105deg,rgba(3,14,38,.96) 0%,rgba(7,36,92,.88) 48%,rgba(4,16,42,.78) 100%),url("../assets/datacenter-hero.webp") center/cover no-repeat}
 .spares-hero::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
 .spares-hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
 .spares-hero h1{margin:12px 0 16px;color:#fff;font-size:clamp(2.7rem,5vw,4.9rem);line-height:1.04;letter-spacing:-.055em}
@@ -3074,7 +3074,7 @@ a { color: inherit; text-decoration: none; }
 .spares-component-card.active span{color:#fff;background:linear-gradient(135deg,var(--blue),var(--cyan))}
 
 .spares-request-layout{display:grid;grid-template-columns:.88fr 1.12fr;gap:34px;align-items:start}
-.spares-request-copy{position:sticky;top:105px;padding:34px;border-radius:30px;color:#fff;background:linear-gradient(135deg,rgba(7,36,92,.97),rgba(5,87,143,.92)),url("../assets/datacenter-hero.jpg") center/cover no-repeat;box-shadow:0 24px 62px rgba(8,35,77,.22)}
+.spares-request-copy{position:sticky;top:105px;padding:34px;border-radius:30px;color:#fff;background:linear-gradient(135deg,rgba(7,36,92,.97),rgba(5,87,143,.92)),url("../assets/datacenter-hero.webp") center/cover no-repeat;box-shadow:0 24px 62px rgba(8,35,77,.22)}
 .spares-request-copy h2{margin:12px 0 14px;color:#fff;font-size:clamp(2rem,4vw,3.1rem);line-height:1.08}
 .spares-request-copy p{color:rgba(255,255,255,.84);margin:0}
 .spares-selected-box{margin:24px 0;padding:20px;border-radius:20px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
@@ -3120,7 +3120,7 @@ a { color: inherit; text-decoration: none; }
   color: #ffffff;
   background:
     linear-gradient(104deg, rgba(2, 12, 34, .98) 0%, rgba(6, 30, 72, .88) 52%, rgba(2, 12, 34, .78) 100%),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
   isolation: isolate;
 }
 
@@ -3515,7 +3515,7 @@ a { color: inherit; text-decoration: none; }
   color: #ffffff;
   background:
     linear-gradient(135deg, rgba(3,17,45,.98), rgba(7,36,92,.94)),
-    url("../assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("../assets/datacenter-hero.webp") center / cover no-repeat;
   box-shadow: 0 25px 70px rgba(8,35,77,.24);
 }
 
@@ -3547,7 +3547,7 @@ a { color: inherit; text-decoration: none; }
   color: #ffffff;
   background:
     linear-gradient(135deg, rgba(7,36,92,.98), rgba(6,197,232,.72)),
-    url("assets/datacenter-hero.jpg") center / cover no-repeat;
+    url("assets/datacenter-hero.webp") center / cover no-repeat;
   box-shadow: var(--shadow);
 }
 
@@ -6525,7 +6525,7 @@ html{scroll-padding-top:112px}
 .spare-compat-text strong{font-size:.86rem;font-weight:800;color:#0a2320}
 .spare-compat-text small{font-size:.8rem;color:#4c5f5b}
 
-.spare-main{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:18px;border-radius:28px;padding:36px;color:#fff;border:0;background:linear-gradient(160deg,rgba(6,42,38,.97),rgba(10,74,66,.94)),url('assets/datacenter-hero.jpg') center/cover no-repeat;box-shadow:var(--shadow)}
+.spare-main{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:18px;border-radius:28px;padding:36px;color:#fff;border:0;background:linear-gradient(160deg,rgba(6,42,38,.97),rgba(10,74,66,.94)),url('assets/datacenter-hero.webp') center/cover no-repeat;box-shadow:var(--shadow)}
 .spare-main-icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#fff}
 .spare-main-icon svg{width:30px;height:30px}
 .spare-main h3{margin:0;font-size:1.85rem;line-height:1.2;color:#fff}
